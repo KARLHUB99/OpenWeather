@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenWeather", "OpenWeather\OpenWeather.csproj", "{9274DD01-D34E-4309-AFB7-F19C6C8D3FF5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenWeatherLib", "OpenWeatherLib\OpenWeatherLib.csproj", "{BC1F5C00-F744-47AA-968D-7CBC03E1330E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9274DD01-D34E-4309-AFB7-F19C6C8D3FF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9274DD01-D34E-4309-AFB7-F19C6C8D3FF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9274DD01-D34E-4309-AFB7-F19C6C8D3FF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9274DD01-D34E-4309-AFB7-F19C6C8D3FF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC1F5C00-F744-47AA-968D-7CBC03E1330E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC1F5C00-F744-47AA-968D-7CBC03E1330E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC1F5C00-F744-47AA-968D-7CBC03E1330E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC1F5C00-F744-47AA-968D-7CBC03E1330E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {530D2130-54F5-41AD-AF2C-EFD94382BBA6}
+	EndGlobalSection
+EndGlobal
