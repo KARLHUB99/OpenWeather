@@ -12,6 +12,7 @@ class Program
     private static IWeatherService _weatherService = default!;
     private static ILogger<Program> _logger = default!;
 
+
     static async Task Main(string[] args)
     {
         var serviceProvider = ConfigureServices();
