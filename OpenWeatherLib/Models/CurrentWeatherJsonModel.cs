@@ -8,7 +8,6 @@ namespace OpenWeatherLib.Models
         public List<WeatherInfo>? Weather { get; set; }
         public string? Name { get; set; }
     }
-
     public class MainInfo
     {
         public double Temp { get; set; }
