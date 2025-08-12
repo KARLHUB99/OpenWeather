@@ -51,7 +51,7 @@ class Program
 
             if (choice == "Q")
             {
-                Console.WriteLine("\nThank you for using the Weather Forecast App. Goodbye!");
+                Console.WriteLine("\nThank you for using the Weather Forecast App. Till next time!");
                 break;
             }
 
